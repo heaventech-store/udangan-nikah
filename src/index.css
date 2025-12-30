@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.2s ease-out forwards;
+}
+/* CINEMATIC FADE UP */
+@keyframes cinematicUp {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.animate-cinematic {
+  animation: cinematicUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* SCROLL CINEMATIC */
+.scroll-cinematic {
+  scrollbar-width: thin;
+  scrollbar-color: #444 transparent;
+}
+
+.scroll-cinematic::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scroll-cinematic::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #dc2626, #7f1d1d);
+  border-radius: 999px;
+}

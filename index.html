@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>The Wedding of Zain & Linda</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://zain-linda.heaventech.cloud/" />
+    <meta property="og:title" content="The Wedding of Zain & Linda" />
+    
+    <meta property="og:image" content="https://zain-linda.heaventech.cloud/preview-wa.jpeg" />
+  
+
+    <script>
+        // Mencari parameter 'to' di URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const namaTamu = urlParams.get('to');
+
+        if (namaTamu) {
+            // Mengubah tanda '+' menjadi spasi biasa
+            const namaAsli = namaTamu.replace(/\+/g, ' ');
+            
+            // 1. Mengubah Judul Tab Browser
+            document.title = "Undangan Spesial: " + namaAsli;
+            
+            // 2. Mengubah Judul Preview WhatsApp secara dinamis
+            const metaTitle = document.querySelector('meta[property="og:title"]');
+            if (metaTitle) metaTitle.setAttribute("content", "Spesial Untuk: " + namaAsli);
+            
+            // 3. Mengubah Deskripsi Preview WhatsApp secara dinamis
+            const metaDesc = document.querySelector('meta[property="og:description"]');
+            if (metaDesc) metaDesc.setAttribute("content", "Halo " + namaAsli + ", kami mengundang Anda ke hari bahagia Zain & Linda.");
+        }
+    </script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
