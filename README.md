@@ -12,7 +12,7 @@ Aplikasi ini sudah aktif 24 jam di jaringan global Cloudflare Pages. Silakan ton
 
 👉 🍿 **[KLIK DI SINI UNTUK MASUK KE WEB UNDANGAN](https://zain-linda.heaventech.cloud)**
 
-> 💡 *Fitur Tiket Tamu Dinamis:* Ubah nama tamu pada amplop digital secara otomatis dengan menyuntikkan parameter `?to=` pada URL browser, contoh: `https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU/?to=Keluarga+Bapak+Budi`
+> 💡 *Fitur Tiket Tamu Dinamis:* Ubah nama tamu pada amplop digital secara otomatis dengan menyuntikkan parameter `?to=` pada URL browser, contoh: `https://https://zain-linda.heaventech.cloud/?to=Keluarga+Bapak+Budi`
 
 ---
 
