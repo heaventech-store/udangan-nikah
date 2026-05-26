@@ -10,7 +10,7 @@ Platform **Undangan Pernikahan Digital Premium** dengan konsep UI/UX yang terins
 ## 🌐 Link Live Streaming (Demo Aplikasi)
 Aplikasi ini sudah aktif 24 jam di jaringan global Cloudflare Pages. Silakan tonton "tayangan perdana" undangan ini melalui tautan berikut:
 
-👉 🍿 **[KLIK DI SINI UNTUK MASUK KE WEB UNDANGAN](https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU)**
+👉 🍿 **[KLIK DI SINI UNTUK MASUK KE WEB UNDANGAN](https://zain-linda.heaventech.cloud)**
 
 > 💡 *Fitur Tiket Tamu Dinamis:* Ubah nama tamu pada amplop digital secara otomatis dengan menyuntikkan parameter `?to=` pada URL browser, contoh: `https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU/?to=Keluarga+Bapak+Budi`
 
