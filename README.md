@@ -1,16 +1,44 @@
-# React + Vite
+# 🎬 Netflix-Themed Premium Digital Wedding Invitation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Cloudflare Pages](https://img.shields.io/badge/Hosted_on-Cloudflare_Pages-2f80ed?style=for-the-badge&logo=cloudflare&logoColor=white)](https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU)
+[![Live Demo](https://img.shields.io/badge/🍿_Now_Streaming-Kunjungi_Website-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU)
 
-Currently, two official plugins are available:
+Platform **Undangan Pernikahan Digital Premium** dengan konsep UI/UX yang terinspirasi penuh dari antarmuka platform streaming dunia, **Netflix**. Proyek ini mendemonstrasikan keahlian *Advanced Front-end Slicing*, manajemen state yang dinamis menggunakan React, serta integrasi *Real-time Database* Supabase untuk fitur interaksi tamu.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌐 Link Live Streaming (Demo Aplikasi)
+Aplikasi ini sudah aktif 24 jam di jaringan global Cloudflare Pages. Silakan tonton "tayangan perdana" undangan ini melalui tautan berikut:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👉 🍿 **[KLIK DI SINI UNTUK MASUK KE WEB UNDANGAN](https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU)**
 
-## Expanding the ESLint configuration
+> 💡 *Fitur Tiket Tamu Dinamis:* Ubah nama tamu pada amplop digital secara otomatis dengan menyuntikkan parameter `?to=` pada URL browser, contoh: `https://GANTI_DENGAN_LINK_CLOUDFLARE_UNDANGAN_BOSKU/?to=Keluarga+Bapak+Budi`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🎯 Fitur Utama "Original Series"
+
+### 1. "Who's Watching?" Personalized Gate
+* Sebelum masuk ke detail acara, tamu disambut dengan halaman otentik pemilihan profil Netflix yang dikustomisasi khusus menjadi foto kedua mempelai untuk membangun *user experience* yang imersif sejak detik pertama.
+
+### 2. Netflix Dashboard UI Replica
+* **Main Feature Banner:** Menampilkan judul acara besar lengkap dengan tombol *Play/Pause* interaktif untuk mengontrol musik latar (Backsound).
+* **Grid Categories Rows:** Informasi krusial (Akad & Resepsi, Profil Mempelai, Galeri Foto, dan Kisah Cinta) dibungkus rapi dalam bentuk baris *carousel slide* horizontal khas barisan film Netflix.
+
+### 3. Live RSVP & Wishes Tracker (Supabase Sync)
+* Fitur pengisian kehadiran (RSVP) dan ruang kirim doa restu yang bekerja secara *real-time*. Setiap "ulasan" atau ucapan dari tamu akan langsung ter-upload ke database cloud **Supabase** dan langsung tayang di web tanpa perlu *reload* halaman.
+
+---
+
+## 🛠️ Tech Stack & Spesifikasi Sistem
+
+* **Frontend Engine:** React.js & Vite (Memastikan transisi antar-elemen mulus tanpa patah-patah).
+* **Styling & Theme:** Tailwind CSS (Kustomisasi palette warna gelap `#141414` dan merah neon `#E50914` khas sinematik Netflix, serta layout yang 100% responsif di layar HP).
+* **Cloud Database:** **Supabase PostgreSQL** dengan fitur *Real-time Subscriptions* aktif.
+* **Hosting Platform:** Cloudflare Pages (Menjamin web sangat ringan diakses ribuan tamu undangan dalam waktu bersamaan).
+
+---
+
+## 📬 Informasi Developer
+
+* **GitHub Profile:** [@heaventech-store](https://github.com/heaventech-store)
